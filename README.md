@@ -4,7 +4,25 @@
 
 A Tampermonkey userscript that displays only the pixel resolution of the video currently playing on Netflix, such as `1920 × 1080`.
 
-[스크립트 · Userscript](./netflix-resolution-only.user.js)
+## 설치 안내 / Installation
+
+### 설치 및 사용
+
+1. [Tampermonkey](https://www.tampermonkey.net/)를 설치합니다.
+2. 브라우저 확장 설정에서 Tampermonkey의 **사용자 스크립트 허용**을 켭니다. 항목이 없으면 [공식 안내](https://www.tampermonkey.net/faq.php#Q209)를 확인하세요.
+3. [스크립트 설치](https://raw.githubusercontent.com/maniac428/netflix-resolution-only/main/netflix-resolution-only.user.js)를 열고 Tampermonkey의 **설치**를 누릅니다.
+4. 넷플릭스를 새로고침합니다.
+
+코드만 열리면 Tampermonkey → **새 스크립트 만들기**에 전체 코드를 붙여넣고 `Ctrl+S`로 저장하세요. 업데이트할 때는 기존 스크립트의 코드를 교체합니다.
+
+### Installation and usage
+
+1. Install [Tampermonkey](https://www.tampermonkey.net/).
+2. Enable **Allow User Scripts** for Tampermonkey in your browser’s extension settings. If the option is missing, see the [official guide](https://www.tampermonkey.net/faq.php#Q209).
+3. Open [Install script](https://raw.githubusercontent.com/maniac428/netflix-resolution-only/main/netflix-resolution-only.user.js) and click **Install** in Tampermonkey.
+4. Refresh Netflix and play a video.
+
+If the link only shows code, paste the full code into Tampermonkey → **Create a new script** and press `Ctrl+S`. To update, replace the code in your existing script.
 
 
 ---
