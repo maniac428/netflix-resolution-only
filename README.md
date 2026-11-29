@@ -32,25 +32,9 @@ If the link only shows code, paste the full code into Tampermonkey → **Create 
 
 ## 함께 쓰기 / Use both scripts together
 
-### 한국어
+[Netflix Plus 5.8 – TGSAN](https://greasyfork.org/en/scripts/478739-netflix-plus)은 사용 가능한 스트림 중 **최고 비트레이트만 사용**하도록 설정할 수 있고, 지원 환경에서는 **UHD를 우선**할 수 있습니다. 해상도 표시기와 함께 쓰면 실제로 어떤 해상도로 재생되는지 바로 확인할 수 있습니다.
 
-[Netflix Plus 5.8 – TGSAN](https://greasyfork.org/en/scripts/478739-netflix-plus)은 넷플릭스 웹 플레이어의 영상·음성·자막 옵션을 조정하는 유저스크립트입니다. [v5.8 소스](https://greasyfork.org/en/scripts/478739-netflix-plus/code)에서 다음 기능을 확인할 수 있습니다.
-
-- **영상:** 호환되는 환경에서 UHD 우선 및 HDR·Dolby Vision 옵션을 제공합니다. 일부 환경에서는 1080p 재생 프로필도 요청합니다. 사용 가능한 스트림 중 최고 비트레이트만 선택하는 옵션도 있습니다.
-- **음성·자막:** Dolby Digital Plus·Dolby Atmos 또는 HE-AAC 5.1 음성 프로필을 기기와 콘텐츠에 따라 사용할 수 있습니다. 더 많은 음성·자막 트랙을 표시하거나 IMSC 대신 SUP 자막을 선택하는 옵션도 있습니다.
-- **재생 정보:** Tampermonkey 메뉴에서 플레이어 정보와 로그를 열 수 있습니다.
-
-두 스크립트를 함께 쓰면 Netflix Plus 설정을 바꾼 뒤 배지에서 실제 재생 해상도를 확인할 수 있습니다. UHD·HDR 재생은 요금제, 콘텐츠, 브라우저와 기기 조건에 따라 달라집니다. [넷플릭스 공식 재생 조건](https://help.netflix.com/ko/node/23931)
-
-### English
-
-[Netflix Plus 5.8 by TGSAN](https://greasyfork.org/en/scripts/478739-netflix-plus) is a userscript that adjusts video, audio, and subtitle options in the Netflix web player. The following features are listed in the [v5.8 source](https://greasyfork.org/en/scripts/478739-netflix-plus/code).
-
-- **Video:** Prefer UHD and request HDR or Dolby Vision on compatible setups. The script also requests 1080p playback profiles in some environments. An option can limit playback to the highest available bitrate.
-- **Audio and subtitles:** Request Dolby Digital Plus, Dolby Atmos, or HE-AAC 5.1 profiles where the device and title support them. Options can show more audio and subtitle tracks or prefer SUP subtitles over IMSC.
-- **Playback tools:** Open player information and logs from the Tampermonkey menu.
-
-Use both scripts to check the actual playback resolution in the badge after changing Netflix Plus settings. UHD and HDR playback depend on your plan, title, browser, and device. [Official Netflix playback requirements](https://help.netflix.com/en/node/23931)
+[Netflix Plus 5.8 by TGSAN](https://greasyfork.org/en/scripts/478739-netflix-plus) can use only the **highest available bitrate** and **prefer UHD** on supported setups. Pair it with this resolution badge to see the actual playback resolution at a glance.
 
 ---
 
