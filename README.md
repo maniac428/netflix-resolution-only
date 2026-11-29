@@ -30,6 +30,12 @@ If the link only shows code, paste the full code into Tampermonkey → **Create 
 
 [스크립트 소스 / Userscript source](./netflix-resolution-only.user.js)
 
+## 함께 쓰기 / Use both scripts together
+
+[Netflix Plus 5.8 – TGSAN](https://greasyfork.org/en/scripts/478739-netflix-plus)과 함께 쓰면, Netflix Plus의 화질 설정을 바꾼 뒤 현재 영상이 어떤 해상도로 재생되는지 배지에서 바로 확인할 수 있습니다.
+
+Pair this script with [Netflix Plus 5.8 by TGSAN](https://greasyfork.org/en/scripts/478739-netflix-plus) to check the actual playback resolution in the badge after changing your Netflix Plus video quality settings.
+
 ---
 
 <sub>검색어 · Search keywords<br>
